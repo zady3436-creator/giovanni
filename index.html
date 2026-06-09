@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pueblos Mágicos de México</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+url('https://images.unsplash.com/photo-1512813195386-6cf811ad3542?w=1600');
+
+background-size:cover;
+background-position:center;
+
+min-height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+color:white;
+}
+
+.contenedor{
+
+text-align:center;
+
+animation:entrada 2s ease;
+}
+
+h1{
+
+font-family:'Cinzel',serif;
+
+font-size:70px;
+
+margin-bottom:20px;
+
+text-shadow:0 0 20px gold;
+}
+
+p{
+
+font-size:22px;
+
+max-width:800px;
+
+margin:auto;
+
+margin-bottom:40px;
+}
+
+.btn{
+
+display:inline-block;
+
+padding:18px 40px;
+
+background:linear-gradient(45deg,#f59e0b,#f97316);
+
+color:white;
+
+text-decoration:none;
+
+font-size:22px;
+
+border-radius:50px;
+
+transition:.5s;
+}
+
+.btn:hover{
+
+transform:scale(1.1);
+
+box-shadow:0 0 25px gold;
+}
+
+@keyframes entrada{
+
+from{
+
+opacity:0;
+transform:translateY(80px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h1>🏆 Pueblos Mágicos de México</h1>
+
+<p>
+
+Descubre algunos de los pueblos más hermosos de México.
+Aprende sobre su cultura, historia y atractivos turísticos
+mediante un divertido juego interactivo.
+
+</p>
+
+<a href="juego.html" class="btn">
+
+🎮 Comenzar Aventura
+
+</a>
+
+</div>
+
+</body>
+</html>
